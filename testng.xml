@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Android Mobile Suite"><test name="ApiDemos Tests"><classes><class name="com.syedirfan.tests.ApiDemosTest"/></classes></test></suite>
